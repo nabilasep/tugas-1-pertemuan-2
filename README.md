@@ -14,4 +14,4 @@
 
 ---
 - **Hasil Pertemuan 2**
-![Video_Hasil](images/videohasil.mp4)
+![Video_Hasil](images/gif.gif)
