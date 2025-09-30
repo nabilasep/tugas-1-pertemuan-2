@@ -15,3 +15,7 @@
 ---
 - **Hasil Pertemuan 2**
 ![Video_Hasil](images/gif.gif)
+
+
+-  **Hasil Pertemuan 3**
+![Video_Hasil](images/gif2.gif)
